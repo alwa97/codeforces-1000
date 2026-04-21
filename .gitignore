@@ -12,3 +12,4 @@ codeforces_new.db
 /.claude/settings.local.json
 __pycache__/
 */__pycache__/
+.venv/
