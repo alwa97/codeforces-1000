@@ -21,7 +21,11 @@
 
 ## Updating the List
 
-Codeforces blocks raw HTTP scraping with Cloudflare (confirmed 2026). Use Chrome:
+```bash
+python annual_update.py
+```
+
+It uses raw HTTP requests by default, but you can use Chrome on macOS if you're getting blocked by Cloudflare:
 
 ```bash
 python annual_update.py --statement-fetcher chrome
