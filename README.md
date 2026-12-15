@@ -1,24 +1,22 @@
 # Short Codeforces Problems
 
-**1549+ problems with statements under 1000 characters**
+**1570+ problems with statements under 1000 characters**
 
-*Updated: 2026-04-21*
-
-Have fun :)
+*Updated: 2026-12-15*
 
 ## Problem Lists
 
 | Skill Level | Problems |
 |:---:|:---:|
-| Newbie | [800](#800) (246) • [900](#900) (54) • [1000](#1000) (71) • [1100](#1100) (79) |
-| Pupil | [1200](#1200) (81) • [1300](#1300) (59) |
-| Specialist | [1400](#1400) (71) • [1500](#1500) (57) |
-| Expert | [1600](#1600) (91) • [1700](#1700) (63) • [1800](#1800) (69) |
-| Candidate Master | [1900](#1900) (85) • [2000](#2000) (56) |
-| Master | [2100](#2100) (56) • [2200](#2200) (57) |
+| Newbie | [800](#800) (252) • [900](#900) (57) • [1000](#1000) (72) • [1100](#1100) (81) |
+| Pupil | [1200](#1200) (81) • [1300](#1300) (60) |
+| Specialist | [1400](#1400) (73) • [1500](#1500) (57) |
+| Expert | [1600](#1600) (91) • [1700](#1700) (63) • [1800](#1800) (71) |
+| Candidate Master | [1900](#1900) (86) • [2000](#2000) (56) |
+| Master | [2100](#2100) (57) • [2200](#2200) (57) |
 | International Master | [2300](#2300) (52) |
-| Grandmaster | [2400](#2400) (58) • [2500](#2500) (49) |
-| International GM | [2600](#2600) (34) • [2700](#2700) (30) • [2800](#2800) (23) • [2900](#2900) (26) |
+| Grandmaster | [2400](#2400) (59) • [2500](#2500) (49) |
+| International GM | [2600](#2600) (34) • [2700](#2700) (30) • [2800](#2800) (24) • [2900](#2900) (26) |
 | Legendary GM | [3000](#3000) (22) • [3100](#3100) (23) • [3200](#3200) (10) • [3300](#3300) (6) • [3400](#3400) (5) • [3500](#3500) (16) |
 
 ## Updating the List
@@ -284,6 +282,12 @@ Chrome setup:
 |244|2195A|<a href="https://codeforces.com/problemset/problem/2195/A" target="_blank">Sieve of Erato67henes</a>|800|
 |245|2200A|<a href="https://codeforces.com/problemset/problem/2200/A" target="_blank">Eating Game</a>|800|
 |246|2200B|<a href="https://codeforces.com/problemset/problem/2200/B" target="_blank">Deletion Sort</a>|800|
+|247|2231A|<a href="https://codeforces.com/problemset/problem/2231/A" target="_blank">Construct an Array</a>|800|
+|248|2236A|<a href="https://codeforces.com/problemset/problem/2236/A" target="_blank">Games on the Train</a>|800|
+|249|2241A|<a href="https://codeforces.com/problemset/problem/2241/A" target="_blank">Divide and Conquer</a>|800|
+|250|2259B|<a href="https://codeforces.com/problemset/problem/2259/B" target="_blank">Minus Two</a>|800|
+|251|2260A|<a href="https://codeforces.com/problemset/problem/2260/A" target="_blank">Monocarp's Contest</a>|800|
+|252|2275A|<a href="https://codeforces.com/problemset/problem/2275/A" target="_blank">In Search of Convenience</a>|800|
 </details>
 
 <details open>
@@ -345,6 +349,9 @@ Chrome setup:
 |52|2035B|<a href="https://codeforces.com/problemset/problem/2035/B" target="_blank">Everyone Loves Tres</a>|900|
 |53|2094C|<a href="https://codeforces.com/problemset/problem/2094/C" target="_blank">Brr Brrr Patapim</a>|900|
 |54|2132B|<a href="https://codeforces.com/problemset/problem/2132/B" target="_blank">The Secret Number</a>|900|
+|55|2233B|<a href="https://codeforces.com/problemset/problem/2233/B" target="_blank">Different Distances</a>|900|
+|56|2246B|<a href="https://codeforces.com/problemset/problem/2246/B" target="_blank">ezraft and Array</a>|900|
+|57|2263B|<a href="https://codeforces.com/problemset/problem/2263/B" target="_blank">Min Matrices</a>|900|
 </details>
 
 <details open>
@@ -423,6 +430,7 @@ Chrome setup:
 |69|2145B|<a href="https://codeforces.com/problemset/problem/2145/B" target="_blank">Deck of Cards</a>|1000|
 |70|2164B|<a href="https://codeforces.com/problemset/problem/2164/B" target="_blank">Even Modulo Pair</a>|1000|
 |71|2203B|<a href="https://codeforces.com/problemset/problem/2203/B" target="_blank">Beautiful Numbers</a>|1000|
+|72|2236C|<a href="https://codeforces.com/problemset/problem/2236/C" target="_blank">Omsk Programmers</a>|1000|
 </details>
 
 <details open>
@@ -509,6 +517,8 @@ Chrome setup:
 |77|2084B|<a href="https://codeforces.com/problemset/problem/2084/B" target="_blank">MIN = GCD</a>|1100|
 |78|2137C|<a href="https://codeforces.com/problemset/problem/2137/C" target="_blank">Maximum Even Sum</a>|1100|
 |79|2179C|<a href="https://codeforces.com/problemset/problem/2179/C" target="_blank">Blackslex and Number Theory</a>|1100|
+|80|2241B|<a href="https://codeforces.com/problemset/problem/2241/B" target="_blank">Good times Good times</a>|1100|
+|81|2244C|<a href="https://codeforces.com/problemset/problem/2244/C" target="_blank">Stepan and Permutation</a>|1100|
 </details>
 
 <details open>
@@ -663,6 +673,7 @@ Chrome setup:
 |57|2044E|<a href="https://codeforces.com/problemset/problem/2044/E" target="_blank">Insane Problem</a>|1300|
 |58|2050D|<a href="https://codeforces.com/problemset/problem/2050/D" target="_blank">Digital string maximization</a>|1300|
 |59|2169C|<a href="https://codeforces.com/problemset/problem/2169/C" target="_blank">Range Operation</a>|1300|
+|60|2260C|<a href="https://codeforces.com/problemset/problem/2260/C" target="_blank">Maximize XOR, Minimize Operations</a>|1300|
 </details>
 
 <details open>
@@ -741,6 +752,8 @@ Chrome setup:
 |69|2009E|<a href="https://codeforces.com/problemset/problem/2009/E" target="_blank">Klee's SUPER DUPER LARGE Array!!!</a>|1400|
 |70|2020C|<a href="https://codeforces.com/problemset/problem/2020/C" target="_blank">Bitwise Balancing</a>|1400|
 |71|2038C|<a href="https://codeforces.com/problemset/problem/2038/C" target="_blank">DIY</a>|1400|
+|72|2276D|<a href="https://codeforces.com/problemset/problem/2276/D" target="_blank">Caveman</a>|1400|
+|73|2278E|<a href="https://codeforces.com/problemset/problem/2278/E" target="_blank">Swap and Negate</a>|1400|
 </details>
 
 <details open>
@@ -1049,6 +1062,8 @@ Chrome setup:
 |67|2184E|<a href="https://codeforces.com/problemset/problem/2184/E" target="_blank">Exquisite Array</a>|1800|
 |68|2187B|<a href="https://codeforces.com/problemset/problem/2187/B" target="_blank">Shortest Statement Ever</a>|1800|
 |69|2206H|<a href="https://codeforces.com/problemset/problem/2206/H" target="_blank">Reflect Sort</a>|1800|
+|70|2276E|<a href="https://codeforces.com/problemset/problem/2276/E" target="_blank">Good Substrings</a>|1800|
+|71|2279C|<a href="https://codeforces.com/problemset/problem/2279/C" target="_blank">Anti-Productive</a>|1800|
 </details>
 
 <details open>
@@ -1141,6 +1156,7 @@ Chrome setup:
 |83|2094H|<a href="https://codeforces.com/problemset/problem/2094/H" target="_blank">La Vaca Saturno Saturnita</a>|1900|
 |84|2117G|<a href="https://codeforces.com/problemset/problem/2117/G" target="_blank">Omg Graph</a>|1900|
 |85|2184G|<a href="https://codeforces.com/problemset/problem/2184/G" target="_blank">Nastiness of Segments</a>|1900|
+|86|2278F|<a href="https://codeforces.com/problemset/problem/2278/F" target="_blank">Modulo and Counting</a>|1900|
 </details>
 
 <details open>
@@ -1267,6 +1283,7 @@ Chrome setup:
 |54|2008H|<a href="https://codeforces.com/problemset/problem/2008/H" target="_blank">Sakurako's Test</a>|2100|
 |55|2038B|<a href="https://codeforces.com/problemset/problem/2038/B" target="_blank">Make It Equal</a>|2100|
 |56|2199E|<a href="https://codeforces.com/problemset/problem/2199/E" target="_blank">Supersequence</a>|2100|
+|57|2252E|<a href="https://codeforces.com/problemset/problem/2252/E" target="_blank">Generational Triplets</a>|2100|
 </details>
 
 <details open>
@@ -1455,6 +1472,7 @@ Chrome setup:
 |56|1913E|<a href="https://codeforces.com/problemset/problem/1913/E" target="_blank">Matrix Problem</a>|2400|
 |57|1958G|<a href="https://codeforces.com/problemset/problem/1958/G" target="_blank">Observation Towers</a>|2400|
 |58|1969E|<a href="https://codeforces.com/problemset/problem/1969/E" target="_blank">Unique Array</a>|2400|
+|59|2276F|<a href="https://codeforces.com/problemset/problem/2276/F" target="_blank">Permutation Coloring Game</a>|2400|
 </details>
 
 <details open>
@@ -1619,6 +1637,7 @@ Chrome setup:
 |21|1904F|<a href="https://codeforces.com/problemset/problem/1904/F" target="_blank">Beautiful Tree</a>|2800|
 |22|1913F|<a href="https://codeforces.com/problemset/problem/1913/F" target="_blank">Palindromic Problem</a>|2800|
 |23|1976F|<a href="https://codeforces.com/problemset/problem/1976/F" target="_blank">Remove Bridges</a>|2800|
+|24|2233F|<a href="https://codeforces.com/problemset/problem/2233/F" target="_blank">Shortest GCD Paths</a>|2800|
 </details>
 
 <details open>
