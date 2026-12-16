@@ -81,8 +81,7 @@ class PdfStatementError(ProblemScrapeError):
 
 
 def default_statement_fetcher():
-    """Use Chrome by default on macOS, where the browser automation path exists."""
-    return CHROME_FETCHER if sys.platform == "darwin" else REQUESTS_FETCHER
+    return REQUESTS_FETCHER
 
 
 def parse_args():
@@ -379,7 +378,7 @@ class RequestsStatementFetcher:
 
     def get_length(self, problem_url):
         """Fetch and measure a Codeforces problem statement."""
-        response = self.session.get(problem_url, timeout=30)
+        response = self.session.get(problem_url, timeout=30, headers={"User-Agent": "x"})
         if response.status_code != 200:
             raise ProblemScrapeError(f"HTTP {response.status_code}")
         if response_is_pdf(response):
@@ -823,21 +822,21 @@ def main():
     
     # Step 2: Scrape missing statements
     scrape_stats = scrape_missing_statements(args)
-    
+
     # Step 3: Generate README
     if scrape_stats['failed'] and scrape_stats['scraped'] == 0:
         print("3. Skipping README generation because statement scraping did not succeed.")
         total_short = get_current_status()[1]
     else:
         total_short = generate_readme()
-    
+
     # Final stats
     conn = open_db()
     db = conn.cursor()
     db.execute("SELECT MAX(contest_id) FROM problems")
     max_contest = db.fetchone()[0]
     conn.close()
-    
+
     print(f"\n=== UPDATE COMPLETE ===")
     print(f"New problems added: {new_problems}")
     print(f"New short problems found: {scrape_stats['short_found']}")
